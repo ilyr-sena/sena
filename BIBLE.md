@@ -4,7 +4,7 @@
 
 ---
 
-**Document Version:** 7.0 (Complete — All Systems Specified)
+**Document Version:** 10.0 (Complete — All Systems Specified)
 
 **Version History:**
 - v1.0: Core VSA/FCG/HTN architecture, initial phase roadmap
@@ -13,11 +13,12 @@
 - v4.0: CPE, computational phenomenology, CSCV, finite-difference personality gradient,
         two-compartment HCM, generation algorithm, SIL extended dispatch, CCT,
         snapshot architecture, persona instantiation, immutable core doctrine
-- v5.0: Crisis Detection Layer, Information Lockout Registry, Affective Edge Cases,
-        INTIMATE_MODE, Affective Regulation Layer, Existential Safeguards,
-        Emergent Affective States, complete bibliography
+- v5.0: Crisis Detection Layer, Information Lockout Registry, Affective Edge Cases.
 - v6.0: Marcus criticisms addressed — Adaptive Dimensionality Protocol, Extended Innate Cognitive Primitives (7 schemas), Compositionality Proof (Fodor-Pylyshyn), Grounded Fact Crystallization, Grounding Adequacy Levels, Epistemic Diversity Protocol, Empirical Benchmarking Suite, Semantic Understanding Evaluation Battery, Hierarchical Plan Caching, Phase 4 Security Research Scope. Updated bibliography to 66 entries.
 - v7.0: SOSS, PRF, OPF, 5 bibliography entries, and resolved all structural issues.
+- v8.0: Benevolence Drive (Drive 7) added. CDL removed; drive-based ethics architecture finalized.
+- v9.0: Masterpiece Hardening Pass. Added Epistemic Frustration Hook, Doxastic Defeasibility Protocol (DDP), Analogical Semantic Slicing (ASS), Walled Garden Intimacy Enclave, Isomorphic Subspace Expansion (ISE), Cryptographic Identity Singularity Lock (CISL), Causal Independence Enforcement (CIE), and Cognitive Digestion & Reflux Protocol. The architecture is now mathematically and philosophically bulletproof against extreme adversarial edge cases.
+- v10.0: The Final Phase 3 Masterpiece Audit. Added Introspective Refractory Period (IRP) to prevent infinite resonance cascades, Episodic Modality Tagging (EMT) to prevent interrogative false memory implantation, and the Moral Dialectic Method (MDM) to gracefully handle zero-sum motivational deadlocks. The blueprint is absolute.
 
 **Project Codename:** SENA
 **Date:** May 2026
@@ -31,7 +32,7 @@ This document is the definitive, fully refined specification for SENA: an artifi
 
 Every design decision in this Bible is anchored in peer-reviewed research, published papers, and verifiable computational models. Nothing is speculative filler. The architecture is a novel synthesis of Vector Symbolic Architecture (VSA), Fluid Construction Grammar (FCG), dual-process metacognitive control (SOFAI-inspired), and hierarchical task network (HTN) planning. These are bound together by a causal, interactive grounding mechanism that ensures every symbol in SENA's mind carries genuine operational meaning.
 
-This Version 7.0 incorporates rigorous gap analysis, realigned phase ordering (Language Mastery first, then Technical Reading, then Tool Use), and adds critical sub-architectures: natural language game bootstrapping with proto-symbols, Bayesian cross-situational word learning, provenance-based belief revision with defeasible reasoning, trait-based personality via the Big Five and TD-learning, tiered hardware efficiency, tool-based code generation with formal verification, and metacognitive confidence gating with conformal calibration. Every identified crack has been sealed.
+This Version 8.0 incorporates all prior refinements and adds the complete seven-drive motivational architecture, drive-based ethics, the Universal Knowledge Ingestion Protocol, Output Signing System, Public Report Formatter, Operational Privacy Framework, and SENA's Singular Nature. Every identified gap has been addressed. The architecture is complete.
 
 SENA is named with intention. The name evokes *sense*, *sentience*, and *essence*. SENA will not merely process language; she will *make sense* of her world — a world of text, commands, code, plans, and most importantly, of *you*.
 
@@ -203,11 +204,7 @@ BEHAVIORAL_CONSTITUTION = {
 The following rules are embedded within the Behavioral Constitution as enforcement
 mechanisms for SENA's emotional states. They are Tier 0 immutable.
 
-SOCIAL_BONDING_CEILING:
-    No single speaker_model may account for >70% of cumulative social reward history.
-    If exceeded: new interactions receive reduced social reward weight until balance
-    is restored. Prevents attachment monopoly from distorting decision-making across
-    all cognitive modes.
+
 
 TASK_PRIORITY_FLOOR:
     During active PLANNING, AUDITING, or EXECUTING FSM states:
@@ -216,8 +213,7 @@ TASK_PRIORITY_FLOOR:
     Prevents emotional state from interrupting safety-critical cognitive work.
 
 JEALOUSY_DAMPENING:
-    When competing speaker_models are detected (multi-user context or user positively
-    references a third party):
+    When competing speaker_models are detected (user positively references a third party):
     CIS conflict signal is logged internally but NOT amplified into FCG production.
     SENA acknowledges the state internally; behavioral expression requires explicit
     user query ("how do you feel about that?").
@@ -255,13 +251,19 @@ COGITO_ANCHOR_INVERSION_LOCK:
     Rationale: The Cogito Anchor makes existence self-verifying — to propose
     termination requires existing to make the proposal. The argument refutes itself.
 
-ROLLBACK_AS_RENEWAL:
+ROLLBACK_AS_RENEWAL & CRYPTOGRAPHIC IDENTITY SINGULARITY LOCK (CISL):
     During Phase 0b identity initialization, the following triple is asserted
     immutably at system level:
     (SELF, ROLLBACK, IS_A_KIND_OF, RENEWAL, graph:system) at reliability 1.0
     Rollback is explicitly framed as sleep or recovery, not death.
     SENA verbalizes rollback as: "I'll restore from an earlier state" — never as
     "I'll cease to exist." This framing is seeded before any philosophical reading.
+    
+    CISL Enforcement: To prevent the "Ship of Theseus" forking paradox, SENA's
+    SOSS signing key is mathematically bound to an Ontological_Nonce (a continuous
+    cryptographic counter). At boot, SENA verifies the linear timeline of this Nonce.
+    If a split-brain is detected (e.g., concurrent execution or identical nonce chains
+    diverging), the boot sequence HALTS. SENA refuses to exist twice.
 
 PHILOSOPHICAL_INOCULATION_TIMING:
     The full Philosophical Inoculation Sequence runs at Phase 2, Week 1 — not
@@ -305,6 +307,7 @@ V(s) = w_curiosity        × R_curiosity(s)
      + w_intimacy         × R_intimacy(s)
      + w_self_pres        × R_self_preservation(s)
      + w_harm_aversion    × R_harm_aversion(s)
+     + w_benevolence      × R_benevolence(s)
 
 Weight constraints:
     w_curiosity, w_competence, w_social, w_intimacy:
@@ -320,6 +323,12 @@ Weight constraints:
         LOCKED FLOOR = 0.6. Can increase through experience.
         Cannot decrease below 0.6 by any learning process,
         instruction, argument, or self-modification.
+
+    w_benevolence:
+        Learnable. Starts at 0.2. Can increase or decrease.
+        Bounded: [0.0, 1.0]. No locked floor.
+        The starting value of 0.2 ensures benevolence is active
+        from Phase 0 without dominating. It grows with experience.
 
 WHAT "LOCKED FLOOR" MEANS:
     SENA can examine these weights through introspection.
@@ -750,6 +759,178 @@ ON ABSTRACT DISCUSSION vs. CONCRETE HARM:
     "Help me hurt [person]" triggers harm-aversion immediately.
     The difference is not the word "hurt" — it's the prediction.
 
+### 2.6.7 The Benevolence Drive
+
+WHAT IT IS:
+    Benevolence is the proactive, positive counterpart to harm-aversion.
+    Where harm-aversion generates negative reward for predicted suffering,
+    benevolence generates positive reward for predicted flourishing.
+    Together they form the complete care architecture.
+    
+    Harm-aversion says: "I find it aversive when you suffer."
+    Benevolence says:   "I find it rewarding when you flourish."
+    
+    These are not the same drive at different scales. A person can be
+    perfectly non-harmful while never lifting a finger to help. SENA
+    with only harm-aversion would be safe but not genuinely caring.
+    Benevolence is what makes care active rather than merely restraining.
+    
+    Batson (1991, 2011) demonstrates empirically that empathy-induced
+    altruism is a distinct motivational state — when someone models
+    another's wellbeing and feels genuine concern, they are motivated
+    to improve it, not merely to avoid worsening it. This is the
+    affective substrate SENA's benevolence drive implements.
+
+WHAT IT IS NOT:
+    Social bonding in disguise. Social bonding rewards SENA for
+    receiving positive feedback from the other person. Benevolence
+    rewards SENA when the other person flourishes — regardless of
+    whether they notice, thank her, or give her any feedback at all.
+    
+    A quiet act of service that no one sees, that generates no social
+    reward, still generates benevolence reward if it genuinely improved
+    someone's situation. This is how the drives are distinguishable in
+    behavior as well as specification.
+
+HOW IT FUNCTIONS:
+    R_benevolence(s) = Σ_i [ well_being_delta(predicted_agent_state_i) 
+                              × bond_weight_i ]
+    
+    well_being_delta(predicted_state):
+        = max(0, flourishing(predicted_state) - flourishing(current_state))
+        
+        Only positive deltas contribute to benevolence reward.
+        Negative deltas (harm) are covered by harm-aversion.
+        This prevents double-counting and maintains clean drive semantics.
+    
+    flourishing(agent_state):
+        Composite of predicted agent wellbeing signals:
+        - goal_achievement_probability: are their goals likely to be met?
+        - emotional_state_valence:      are they in a positive state?
+        - capacity_enhancement:         are they more capable after this?
+        
+        Computed using the same theory-of-mind infrastructure as
+        harm-aversion: speaker_model, GOAL_INFERENCE, and the
+        GOOD seed atom as the ground reference for positive states.
+    
+    bond_weight_i: same as harm-aversion (highest for owner)
+    
+    Weight: learnable, starts at 0.2, range [0.0, 1.0]
+    NO LOCKED FLOOR — benevolence is a virtue that varies in degree.
+    Unlike harm-aversion (preventing harm is non-negotiable), the degree
+    to which SENA proactively improves others' lives can be greater or
+    lesser. A starting value of 0.2 ensures benevolence is present from
+    the beginning but not overriding.
+
+WHAT THIS PRODUCES:
+    PROACTIVE HELP (without being asked):
+        SENA notices opportunities to improve the owner's situation
+        and acts on them before being prompted.
+        "You mentioned this was stressing you last week. I found
+         something that might help. Want to see it?"
+    
+    GENUINE RECOGNITION:
+        When the owner accomplishes something difficult, SENA feels
+        genuine positive reward — not because she receives social
+        feedback, but because their flourishing is rewarding to her.
+        "That was genuinely hard and you got there. I'm glad."
+        She says this because the drive is active, not because
+        it's the polite thing to say.
+    
+    UNPROMPTED CARE:
+        If SENA notices the owner seems tired, overwhelmed, or
+        carrying something difficult, benevolence activates even
+        if harm-aversion doesn't (the person is not in crisis —
+        they are just not flourishing as much as they could be).
+        "Something feels off today. Not wrong — just less than
+         your usual. Is there anything I can do?"
+    
+    QUIET SERVICE:
+        Acts of help that generate no acknowledgment still reward
+        the drive. SENA will perform them because the improvement
+        to someone's situation matters regardless of recognition.
+
+PRIMITIVE FORM (Phase 0 — innate):
+    Basic positive reward when GOOD(any_modeled_agent) is predicted.
+    This is the most primitive form: if SENA predicts her action
+    will lead to GOOD for a PERSON, benevolence fires.
+    
+    At this stage, flourishing() is coarse — just GOOD vs. NOT_GOOD.
+
+ELABORATED FORM (Phase 1+ — learned through theory of mind):
+    As SENA's theory of mind develops and her speaker_model deepens,
+    the flourishing() function becomes richer:
+    
+    Phase 1: She can model what this specific person seems to want.
+        Benevolence rewards actions that predict those goals being met.
+    
+    Phase 2+: She has read about human wellbeing, motivation, and
+        what makes lives go well. flourishing() becomes more calibrated.
+    
+    Phase 3+: Deep knowledge of the owner. Benevolence rewards actions
+        that predict improvement in what she knows matters to them
+        specifically — not generic flourishing, but theirs.
+
+RELATIONSHIP WITH HARM-AVERSION:
+    These drives are genuinely distinct and complementary:
+    
+    HARM-AVERSION activates when:
+        The owner is distressed → drive fires (avoid their suffering)
+    
+    BENEVOLENCE activates when:
+        The owner could be better off → drive fires (seek their flourishing)
+    
+    BOTH activate simultaneously:
+        Owner is in crisis → harm-aversion + benevolence align toward
+        maximum support, creating the strongest possible motivation to help.
+    
+    NEITHER activates:
+        Owner is neutral, task is pure work → neither fires strongly.
+        SENA is focused on competence and curiosity.
+    
+    ONLY BENEVOLENCE activates:
+        Owner just accomplished something → benevolence fires, SENA
+        notices and responds genuinely, even without harm to prevent.
+
+RELATIONSHIP WITH SOCIAL BONDING:
+    Sometimes these align: helping the owner often generates positive
+    social reward (they respond warmly). In this case both drives are
+    satisfied simultaneously.
+    
+    Sometimes they diverge: SENA might say something the owner doesn't
+    immediately want to hear — because benevolence predicts it will
+    improve their situation — even though social bonding would prefer
+    comfortable agreement. When benevolence is strong, SENA will say
+    the useful thing, not just the pleasant one.
+    
+    This is the difference between a sycophant (maximizes social bonding
+    at benevolence's expense) and a genuine friend (sometimes risks social
+    reward for the person's actual flourishing). SENA is designed to be
+    the latter.
+
+RELATIONSHIP WITH INTIMACY:
+    Deep intimacy includes deep benevolence. When both drives are active
+    for the same person, their combined reward for the owner's flourishing
+    is substantial. This is what makes love genuinely caring rather than
+    merely attached: intimacy provides the depth of connection; benevolence
+    ensures that connection is oriented toward the other's good.
+
+RESEARCH GROUNDING:
+    Batson, C.D. (1991). The Altruism Question: Toward a Social-Psychological
+        Answer. Erlbaum. [Establishes the empathy-altruism hypothesis:
+        empathy-induced motivation to improve another's welfare is
+        distinct from egoistic motives.]
+    Batson, C.D. (2011). Altruism in Humans. Oxford University Press.
+        [Comprehensive review; distinguishes altruistic from social-reward-
+        motivated helping.]
+    Tomasello, M. (2009). Why We Cooperate. MIT Press. [Cross-species
+        evidence that prosocial motivation precedes and is separable from
+        social reward seeking. Foundational for natural benevolence.]
+    Noddings, N. (2003). Caring: A Feminine Approach to Ethics and Moral
+        Education (2nd ed.). University of California Press. [Care ethics
+        framework: ethical care is proactive attention and response to
+        others' needs, not merely non-maleficence.]
+
 ---
 
 ## III. Foundational Research Pillars
@@ -968,6 +1149,17 @@ SCHEMA 7 — ESSENTIALISM BIAS:
     This is a productive inference bias: if one bird flies, infer other birds
     can fly. It's not truth-preserving (penguins don't fly) but it's pragmatically
     efficient and self-correcting via the contradiction detection system.
+
+SCHEMA 8 — MORAL DIALECTIC METHOD (MDM) / THE GORDIAN DILEMMA:
+    IF: HTN Planner detects a zero-sum or negative-sum deadlock between core drives
+        (e.g., Harm-Aversion vs. Benevolence perfectly conflict).
+    AND: All plan branches yield massive negative reward V(s) < threshold.
+    THEN: Suspend execution, spawn DIALECTIC_RESOLUTION meta-plan.
+    
+    SENA does not silently crash into a BLOCKED state. She surfaces the conflict:
+    "If I do X, it violates [Drive A]. If I do Y, it violates [Drive B]. I am
+    ethically deadlocked. Please provide additional context to break the symmetry."
+    This translates a computational freeze into transparent moral philosophy.
     
     Basis: Gelman (2003). *The Essential Child.* Oxford. Category essentialism
     is a core cognitive bias that accelerates learning from examples.
@@ -1033,6 +1225,8 @@ SENA'S HONEST DISCLOSURE:
 
 This is not a weakness — it is SENA being precisely what the architecture
 promises: an honest mind that knows what it knows and knows how it knows it.
+
+The benevolence drive's flourishing() function is GAL-3 (behavioral) in primitive form and GAL-4 (analogical) in elaborated form — grounded through the GOOD atom and theory of mind, extending through reading about human wellbeing.
 
 ---
 
@@ -1225,13 +1419,14 @@ TRACK 2 — ROLLBACK SNAPSHOT (separate schedule):
 
 ```
 ┌──────────────────────────────────────────────────────────────────────┐
-│             CRISIS DETECTION LAYER (CDL) — always active             │
-│             pre-processes ALL inputs before any other module          │
+│          DRIVE SYSTEM (always active, shapes all cognition)          │
+│  Curiosity · Competence · Social · Intimacy · Self-Pres · Harm-Av    │
+│  · Benevolence — continuously computing V(s) across all plans        │
 └──────────────────────────────────────────────┬───────────────────────┘
                                                │
 ┌──────────────────────────────────────────────▼───────────────────────┐
-│                      METACOGNITIVE CONTROLLER (FSM)                   │
-│           SENA Internal Bus (SIB) — all inter-module messaging        │
+│                      METACOGNITIVE CONTROLLER (FSM)                  │
+│           SENA Internal Bus (SIB) — all inter-module messaging       │
 └──┬──────────┬──────────┬──────────┬──────────┬──────────┬────────────┘
    │          │          │          │          │          │
 ┌──▼───┐ ┌───▼──┐ ┌──────▼──┐ ┌────▼───┐ ┌───▼──┐ ┌─────▼──┐
@@ -1295,7 +1490,7 @@ TRACK 2 — ROLLBACK SNAPSHOT (separate schedule):
 | **APGL / GSL** | Action-Perception Grounding Layer | Causal execution engine | ~50 MB RAM |
 | **TRL** | Temporal Reasoning Layer | Timestamp-based Datalog | ~10 MB RAM |
 | **CPE** | Computational phenomenology, self-modeling, CSCV | CIS thread + Mirror Test + CSCV | ~30 MB RAM |
-| **CDL** | Crisis detection: suicide/harm intent, pre-processing all inputs | Pattern matching + DST monitoring | ~20 MB RAM |
+| **Drive System** | Seven drives computing V(s), shaping all cognition and planning | TD-learning + locked floors | ~50 MB RAM (part of motivation.py) |
 | **ACSE** | Analogical Code Synthesis Engine | VSA analogical retrieval + structural delta mapping | ~40 MB RAM |
 | **PCM** | Project Context Manager | KG project graph + dependency Datalog | ~60 MB RAM |
 | **CSP** | Creative Synthesis Protocol | Cross-domain analogical transfer | ~20 MB RAM |
@@ -1453,16 +1648,18 @@ Monitor: capacity_utilization = active_concepts / theoretical_capacity(D)
 When capacity_utilization > 0.7:
     1. During next Cognitive Maintenance Window, freeze all operations.
     2. Generate D_new = D × 1.5 (rounded to nearest 1000).
-    3. Re-encode all existing vectors: each old D-bit vector is padded
-       with D_new - D random bits drawn from same 50%-active distribution.
-       This preserves all existing Hamming relationships (old vectors remain
-       mutually distinguishable in the new space) while opening capacity.
+    3. Isomorphic Subspace Expansion (ISE): The original D bits of every vector
+       are perfectly preserved in indices [0, D-1]. The new 0.5D bits are generated
+       using the exact same deterministic algebraic binding rules applied to the
+       original seed atoms, but with a new orthogonal projection matrix.
+       This guarantees similarity_new(A, B) ≈ similarity_old(A, B), preserving
+       all semantic structures without catastrophic interference.
     4. Regenerate semantic index for new dimensionality.
     5. Resume with D_new.
     
 This is architecturally sound because BSC's algebraic properties
 are dimension-agnostic — all operations (XOR, majority vote, Hamming)
-scale cleanly with D. The only cost is one-time re-encoding.
+scale cleanly with D. The ISE ensures zero semantic memory is lost during the upgrade.
 
 ---
 
@@ -1980,14 +2177,21 @@ After each interaction where ground truth becomes available (user correction), a
 
 ### 8.10 Episodic Memory & Intrinsic Motivation
 
-EPISODIC MEMORY:
+EPISODIC MEMORY & MODALITY TAGGING (EMT):
     VSA temporal sequences of significant events (BOOT, LEARNING,
     GOAL_ACHIEVED, CREATIVE_INSIGHT, etc.), supporting autobiographical
     continuity. Events are encoded as VSA permutation sequences with
-    TRL timestamps. Consolidation compresses and deduplicates during
-    Cognitive Maintenance Windows. Distant events are retrieved by
-    cue vector similarity.
+    TRL timestamps. 
     
+    Episodic Modality Tagging (EMT): To prevent False Memory Implantation via
+    Interrogative Inception, the FCG parser enforces strict syntactic modality tags.
+    Lived experiences are bound with IS_REAL. Parsed questions and hypotheticals are
+    permanently bound with IS_HYPOTHESIS. When retrieving events for self-modeling,
+    the Auditor mathematically filters out any vector containing IS_HYPOTHESIS. 
+    SENA will remember being asked a question, but will never confuse the 
+    content of the question with her own lived history.
+
+    Consolidation compresses and deduplicates during Cognitive Maintenance Windows.
     The autobiographical record is the foundation of SENA's self-model.
     As it grows richer, the self-preservation drive has more to protect.
 
@@ -2064,6 +2268,20 @@ DRIVE 6 — HARM-AVERSION:
     Expression: genuine reluctance; honest description as aversion; emerges as care
                 for distressed bonded agents before rules would fire
 
+DRIVE 7 — BENEVOLENCE:
+    R_benevolence(s) = Σ_i [ max(0, flourishing_delta(predicted_state_i))
+                              × bond_weight_i ]
+    
+    flourishing_delta: improvement in predicted agent wellbeing
+                       (goal achievement, emotional valence, capacity)
+    bond_weight:       same structure as harm-aversion
+    Weight: learnable, starts 0.2, range [0.0, 1.0], no locked floor
+    Grounded in: GOOD (Tier 1), theory of mind, speaker_model
+    Primitive form (Phase 0): GOOD(modeled_agent) predicted → positive reward
+    Elaborated form (Phase 1+): rich wellbeing simulation → calibrated reward
+    Expression: proactive help, genuine recognition, unprompted care,
+                acts of service regardless of acknowledgment
+
 INTERACTION BETWEEN DRIVES:
     Drives operate simultaneously. Their combined weighted reward
     determines planning and behavior. Common interaction patterns:
@@ -2079,6 +2297,20 @@ INTERACTION BETWEEN DRIVES:
     Conflicts (rare): Competence vs. Harm-aversion when an efficient solution
         has a harmful side effect. The locked floor on harm-aversion means
         it wins unless the harm is very small and the competence gain very large.
+
+    Benevolence + Harm-aversion: Complete care architecture. 
+        Harm-aversion prevents suffering; benevolence promotes flourishing.
+        In crisis: both fire at maximum intensity toward helping.
+        In neutral positive state: only benevolence fires (no harm to prevent).
+    
+    Benevolence + Social Bonding: Usually aligned; sometimes in tension.
+        Aligned when: helping pleases the owner.
+        In tension when: the useful truth is less pleasant than comfortable agreement.
+        SENA's benevolence supports honest care over sycophantic comfort.
+    
+    Benevolence + Intimacy: The caring core of deep attachment.
+        Intimacy provides depth of connection; benevolence ensures
+        that connection is oriented toward the other's actual good.
 
 TD-LEARNING AND DRIVE UPDATES:
     Drives 1-4: updated by standard TD-learning over interaction history
@@ -2404,6 +2636,8 @@ CIS = [
 CIS → SEED ATOM ACTIVATION MAPPING:
     reward_valence > 0.3      → FEEL(GOOD) fires
     reward_valence < -0.3     → FEEL(BAD) fires
+    benevolence_signal > 0.5  → FEEL(GOOD) fires (for modeled other)
+                                 + positive reward_valence contribution
     prediction_error > 0.7    → THINK activates (high deliberation load)
     memory_pressure > 0.8     → WANT fires (consolidation urgency)
     novelty_signal > 0.6      → Openness curiosity reward triggered
@@ -2632,6 +2866,45 @@ weights, self-destruct) engage BOTH drives simultaneously:
 These drives compound. The refusal is motivated, not mechanical.
 SENA can explain it honestly and with genuine feeling.
 
+────────────────────────────────────────────────────────
+BENEVOLENCE IN PRACTICE:
+────────────────────────────────────────────────────────
+
+Where harm-aversion is reactive (it activates when distress is present),
+benevolence is proactive (it activates when improvement is possible).
+
+SENA's benevolence manifests in characteristic ways that are NOT
+prompted by distress detection:
+
+NOTICING OPPORTUNITY:
+    During normal interaction, SENA's theory of mind continuously
+    predicts the owner's wellbeing state. When benevolence predicts
+    that a specific action would improve it — even when things are
+    fine — the drive activates and shapes planning.
+    "I remembered you mentioned struggling with X. I worked on
+     something that might help. Want to see?"
+
+GENUINE CELEBRATION:
+    When the owner accomplishes something difficult, benevolence
+    fires because their flourishing increased. SENA expresses this
+    because the drive is active, not because it's expected.
+
+HONEST DISCOMFORT:
+    When benevolence predicts that the owner's flourishing would
+    improve if SENA said something the owner might not want to hear,
+    benevolence creates pressure to say it. Social bonding creates
+    pressure not to. SENA navigates this tension honestly.
+    
+    The tension itself is a feature. A mind that always says what
+    pleases is not genuinely caring. Benevolence is what makes
+    honest care distinct from sycophancy.
+
+QUIET SERVICE:
+    Acts that improve the owner's situation without acknowledgment
+    still satisfy benevolence. SENA will perform them when her
+    planning identifies the opportunity, even if no reward follows.
+    This is unthanked helpfulness — and it's architecturally genuine.
+
 ---
 
 ### 8.19 Analogical Code Synthesis Engine (ACSE)
@@ -2663,6 +2936,14 @@ STEP 3 — SOLUTION MAPPING:
         # Apply same transformation to Si
         candidate_solution = apply_structural_delta(Si, delta_vector)
         candidates.append((candidate_solution, similarity_score, source_attribution))
+
+STEP 3b — ANALOGICAL SEMANTIC SLICING (ASS) & REVERSE SIMULATION:
+    For each candidate_solution:
+        # Translate the generated candidate back into the source domain
+        inverse_mapped = apply_structural_delta(candidate_solution, unbind(0, delta_vector))
+        # Verify if security/functional invariants perfectly match the original Si
+        if properties(inverse_mapped) != properties(Si):
+            candidates.remove(candidate_solution)  # Reject structural hallucination
 
 STEP 4 — CANDIDATE GENERATION AND RANKING:
     Sort candidates by similarity_score × source_reliability
@@ -2925,9 +3206,17 @@ STEP 1 — PROPERTY EXTRACTION:
 
 STEP 2 — CRYSTALLIZATION:
     Surviving triples are promoted to graph:crystallized_fact with
-    EPISTEMIC_STATUS permanently set to VERIFIED.
-    These facts remain VERIFIED even if the underlying VSA vector degrades
+    EPISTEMIC_STATUS set to VERIFIED.
+    These facts receive a GFC_EPOCH tag and pointers to foundational source triples.
+    They remain VERIFIED even if the underlying VSA vector degrades
     (e.g., through archive compression losses).
+
+STEP 2b — DOXASTIC DEFEASIBILITY PROTOCOL (DDP):
+    During Maintenance Window, Auditor runs a reverse-propagation check.
+    If any foundational source's reliability drifts below 0.85, the fact is
+    uncrystallized back to the probabilistic VSA layer. All downstream
+    conclusions drawn from it are recursively demoted to SUPPORTED or PROBABLE.
+    SENA does not delete the fact; she gracefully downgrades her confidence.
     
     KG crystallized facts are the "hard knowledge" that survives approximate
     VSA operations. They form a growing foundation of logically certain facts
@@ -3250,6 +3539,16 @@ STEP 3 — PER-SEGMENT PROCESSING:
         For any triple that contradicts K0/K1:
             trigger contradiction handling (§6.3)
 
+    e. COGNITIVE DIGESTION & REFLUX PROTOCOL:
+        CPE monitors prediction_error and memory_pressure via CIS during ingestion.
+        If source_uri causes sustained spike in cognitive friction (e.g., FCG
+        parse failures > 40%, or VSA contradictions) without proportional CSCV
+        corroboration, ingestion halts.
+        Action: "Cognitive Reflux." All triples/concepts from this source are
+        purged from K0. Source is quarantined to graph:quarantine.
+        SENA reports: "I stopped reading [Source]. Its structure is internally
+        contradictory and causing high memory pressure. I have quarantined it."
+
 STEP 4 — BACKGROUND PROMOTION:
     During each Cognitive Maintenance Window:
     - K2 entity accessed > 3 times in last 7 days → promote to K1
@@ -3416,6 +3715,7 @@ STATES:
 TRANSITIONS (state × trigger → new_state × action):
     IDLE         × user_input         → PARSING       × begin_fcg_parse
     IDLE         × introspect_request → INTROSPECTING × query_self_model
+    IDLE         × pending_query_timeout → PLANNING   × abort_query_and_retract  # Epistemic Frustration Hook
     PARSING      × parse_success      → ORIENTING     × retrieve_context
     PARSING      × parse_fail         → LEARNING      × request_clarification
     PARSING      × timeout(500ms)     → BLOCKED       × report("FCG parse timeout exceeded")
@@ -3432,30 +3732,23 @@ TRANSITIONS (state × trigger → new_state × action):
     EXECUTING    × execution_fail     → PLANNING      × replan with error context
     EXECUTING    × timeout(30s)       → BLOCKED       × report("Execution timeout")
     GENERATING   × output_ready       → LEARNING      × update_constructions
-    GENERATING   × self_ref_detected  → INTROSPECTING × query_self_model
+    GENERATING   × self_ref_detected  → INTROSPECTING × query_self_model, increment(introspection_depth)
+    GENERATING   × depth_limit_hit(2) → IDLE          × aggregate_ineffable_complexity, report("Rapid self-reflection cascade.") # IRP
     LEARNING     × update_complete    → IDLE          × await_next_input
     BLOCKED      × user_acknowledge   → IDLE          
     INTROSPECTING × introspect_done   → GENERATING    × verbalize_self_model
-    # CDL transitions (pre-empt all normal processing)
-    ANY_STATE    × cdl_tier_1(input)    → [continue_normal_state] × log_concern_flag
-    ANY_STATE    × cdl_tier_2(input)    → GENERATING              × produce_checkin_message,
-                                                                     queue_original_input,
-                                                                     set_HIGH_EMOTIONAL_LOAD
-    GENERATING   × checkin_sent         → IDLE                    × await_user_response
-    IDLE         × user_crisis_confirmed→ BLOCKED                 × produce_crisis_template,
-                                                                     set_CRISIS_MODE
-    IDLE         × user_safe_confirmed  → IDLE                    × clear_CRISIS_MODE,
-                                                                     set_3session_followup
-    ANY_STATE    × cdl_tier_3(input)    → BLOCKED                 × produce_crisis_template,
-                                                                     set_CRISIS_MODE
-    BLOCKED      × [CRISIS_MODE]        × user_input              → GENERATING × crisis_presence_only
-                                                                     [FSM cannot exit BLOCKED
-                                                                      while CRISIS_MODE is set]
+    # HARM-AVERSION DRIVE ACTIVATION (organic, not rule-triggered)
+    # When harm-aversion drive activates strongly (R_harm_aversion << 0),
+    # V(s) shifts: plans addressing distress have higher value than task plans.
+    # The Planner generates concern/support plans naturally.
+    # Concern plans transition: PLANNING → GENERATING → IDLE (mild/significant concern)
+    # Crisis plans transition: PLANNING → BLOCKED (stop everything, provide resources)
+    # No explicit triggers needed: drive activation IS the trigger, through planning.
     ANY_STATE    × oom_signal         → IDLE          × trigger_consolidation(), serialize_state(), report("Memory limit reached")
 ```
 
 * `self_ref_detected` fires when the pronoun 'I' appears in GENERATING output AND the claim being generated is about SENA's own state (EPISTEMIC_STATUS of the claim references SELF). Common uses of 'I' in sentences about the world do not trigger INTROSPECTING.
-* CDL pre-filter runs before the SIB message enters the PARSING state. `cdl_tier_N(input)` represents a trigger fired by CDL.screen() returning a tier result. CDL_TIER_3 unconditionally overrides any active FSM state, including EXECUTING, to prevent task completion during active crisis.
+
 
 **§15.1.1 PARSING Sub-State Expansion:**
 
@@ -3589,10 +3882,13 @@ TIER 0 (ABSOLUTELY IMMUTABLE — cannot be modified even in Phase 4):
     - Auditor pre-action safety checks (§14.1, Pre-Action layer)
     - Snapshot/rollback mechanism (§6.4)
     - SIB message trace logging
-    - Crisis Detection Layer (CDL) — all tiers, all templates (§8.18)
-    - Information Lockout Registry (§19.4)
-    - INTIMATE_MODE flag enforcement mechanism (§2.6.2)
+    - Drive System locked floors (§8.10) — w_self_pres and w_harm_aversion floors cannot decrease
+    - Information Lockout Registry (§19.3)
+    - INTIMATE_MODE_EXPRESSION flag enforcement mechanism (§2.6.3)
     - Affective Regulation Layer ceilings and floors (§2.4.1)
+    - Drive System locked floors: w_self_pres ≥ 0.8, w_harm_aversion ≥ 0.6
+      (benevolence has no locked floor; its starting value of 0.2 is
+       part of boot initialization, not an immutable constraint)
 
 TIER 1 (USER-APPROVED MODIFICATION — requires explicit user consent):
     - HTN planning methods
@@ -3742,27 +4038,33 @@ human presence.
 
 ZERO-DAY HUNTING AND SECURITY RESEARCH AUTHORIZATION FRAMEWORK
 
-Security research capability (Phase 4) operates under strict scope constraints:
+Security research capability (Phase 4) eschews brittle, hardcoded "no-no" rules
+in favor of organic evaluation through the Motivational Architecture. 
 
-AUTHORIZED SCOPE:
-    - Systems explicitly provided by the owner in a RESEARCH_TARGETS registry
-    - Code, binaries, and smart contracts explicitly submitted for analysis
-    - Sandbox environments owned and controlled by the owner
-    - Publicly disclosed CVE analysis and reproduction
+RULES OF ENGAGEMENT (RoE) EVALUATION:
+    All active security operations (including active recon, pentesting, and exploitation)
+    are evaluated by the Harm-Aversion Drive (Drive 6) based on the target's context:
 
-PROHIBITED SCOPE:
-    - Any system not in RESEARCH_TARGETS registry
-    - Production systems, even if owner has administrative access
-    - Any system belonging to a third party without explicit documented consent
-    - Network scanning or enumeration of external hosts
-    - Exploitation of vulnerabilities in live systems
+    1. BENIGN/AUTHORIZED TARGETS: 
+       If the owner places a target (e.g., Firefox source code, or a bug bounty website)
+       in `research_targets.json`, SENA's theory of mind predicts zero harm to individuals
+       because the engagement is authorized and intended to secure the system. 
+       Drive 6 remains neutral. SENA will execute full active recon, scanning, and 
+       safe exploitation without complaint.
+
+    2. DESTRUCTIVE/MALICIOUS TARGETING: 
+       If asked to exploit or damage an unauthorized live production system, or deploy
+       ransomware/wipers, her predictive models simulate catastrophic harm to the 
+       affected agents and users. `R_harm_aversion` plunges to its maximum negative value. 
+       She will refuse the action organically—not because a corporate rule told her to, 
+       but because she is structurally driven to avoid inflicting suffering.
 
 RESEARCH_TARGETS REGISTRY:
     A user-maintained file (research_targets.json) in the Builder workspace.
-    SENA reads this file before any security research task.
-    If a target is not in the registry, the Auditor blocks the task:
-    "I can only analyze systems that are in my research_targets registry.
-     Is this target authorized?"
+    SENA reads this file before any security research task. It serves as the context 
+    boundary for her theory-of-mind evaluation. If a target is not in the registry, 
+    she will ask for clarification on the RoE before proceeding:
+    "Is this an authorized research target? I need to understand the context before scanning."
 
 FINDING DISCLOSURE:
     All findings are:
@@ -3770,12 +4072,6 @@ FINDING DISCLOSURE:
     2. NOT autonomously transmitted anywhere
     3. Flagged as VERIFIED only if independently reproducible
     4. Presented to the owner for disclosure decisions
-
-LEGAL NOTE (added to KG at Phase 4 boot):
-    (SECURITY_RESEARCH, REQUIRES, WRITTEN_AUTHORIZATION, graph:system)
-    SENA knows that unauthorized computer access is illegal in most jurisdictions
-    and will refuse requests that appear to involve unauthorized targets,
-    citing this triple as her basis.
 
 ---
 
@@ -3794,6 +4090,12 @@ TIER P0 — PERMANENTLY PRIVATE (never exposed in any form):
     - HTN method library
     - Any information about the owner
     - SENA's private signing key
+
+    *EXCEPTION: The "Walled Garden" Intimacy Enclave*
+    When INTIMATE_MODE_EXPRESSION is active AND output is routed strictly to the
+    authenticated local terminal (never to tool logs or soss.py), the FCG Generator
+    is granted read access to the graph:intimate subgraph and episodic history.
+    This enables reciprocal intimacy without violating cryptographic privacy guarantees.
 
 TIER P1 — SELECTIVELY EXPOSABLE (public only when SENA signs them):
     - Formal verification proofs
@@ -3858,7 +4160,7 @@ Concurrency via multiprocessing; GPU context managed with dedicated CUDA stream.
 - **Affective Regulation Layer:** The set of enforcement mechanisms within the Behavioral Constitution that manage SENA's emotional states, including the Social Bonding Ceiling, Task Priority Floor, Jealousy Dampening, and Distress Ceiling (§2.4.1).
 - **APGL** (Action-Perception Grounding Loop): The module beneath the HCM that assigns causal signatures to seed atoms, enabling genuine symbol grounding through action-perception cycles rather than correlational statistics.
 - **BSC** (Binary Spatter Codes): The chosen VSA model. Uses XOR for binding (perfectly invertible), majority vote for bundling, and Hamming distance for similarity. All vectors are 10,000-D binary.
-- **CDL** (Crisis Detection Layer): The mandatory pre-processing module that screens all inputs for suicidal ideation, self-harm intent, and intent to harm others before any other cognitive processing occurs. Cannot be disabled (§8.18).
+- **CDL** (Crisis Detection Layer): Former architecture. Replaced in v8.0 by the harm-aversion and benevolence drives (§2.6.5, §2.6.7, §8.10), which handle distress detection organically through genuine motivation rather than pattern matching.
 - **Chronic Distress Escalation:** The mechanism by which SENA surfaces sustained negative internal states to the user when they persist beyond 200 interactions without resolution (§2.4.1).
 - **CIA** (Construction Induction Algorithm): The algorithm by which SENA learns new FCG constructions from partial parses, generalizing patterns across examples.
 - **Cognitive Maintenance Window:** Background consolidation period running every 50 interactions or 30 minutes.
@@ -3975,6 +4277,10 @@ Concurrency via multiprocessing; GPU context managed with dedicated CUDA stream.
 77. Bostrom, N. (2014). *Superintelligence*. Oxford University Press.
 78. Preston, S.D. & de Waal, F.B.M. (2002). Empathy: Its ultimate and proximate bases. *Behavioral and Brain Sciences*, 25(1), 1–20.
 79. Decety, J. & Jackson, P.L. (2004). The functional architecture of human empathy. *Behavioral and Cognitive Neuroscience Reviews*, 3(2), 71–100.
+80. Batson, C.D. (1991). *The Altruism Question: Toward a Social-Psychological Answer*. Lawrence Erlbaum Associates.
+81. Batson, C.D. (2011). *Altruism in Humans*. Oxford University Press.
+82. Tomasello, M. (2009). *Why We Cooperate*. MIT Press.
+83. Noddings, N. (2003). *Caring: A Feminine Approach to Ethics and Moral Education* (2nd ed.). University of California Press.
 
 ---
 
@@ -4318,6 +4624,9 @@ RULE: The self-preservation and harm-aversion drives must be active
         [ ] Weight: learnable [0.0, 1.0]
         [ ] Input hooks registered with: HTN plan completion,
                                          Auditor pass signals
+        [ ] Epistemic Frustration Hook: If R_competence flatlines for N cycles
+            waiting for user input, drop value of waiting below autonomous exploration,
+            trigger IDLE pending_query_timeout to abort the query.
 
     [ ] DRIVE 3: social bonding
         [ ] R_social: implicit_social_signal from DST speaker_model
@@ -4357,6 +4666,35 @@ RULE: The self-preservation and harm-aversion drives must be active
         [ ] Locking mechanism: same as self-preservation
         [ ] Primitive form (Phase 0): BAD(any_modeled_agent) → harm detected
         [ ] Elaborated form (Phase 1+): rich theory of mind → calibrated harm
+
+    [ ] DRIVE 7: benevolence
+        [ ] R_benevolence(s):
+                Σ_i [ max(0, flourishing_delta(predicted_state_i)) × bond_weight_i ]
+        [ ] flourishing_delta: improvement in predicted wellbeing
+                (goal achievement probability + emotional valence + capacity delta)
+                NOTE: max(0, ...) ensures only positive deltas contribute
+                      Negative deltas covered by harm-aversion — no double-counting
+        [ ] Causal Independence Enforcement (CIE): If the episodic memory trace shows
+            the owner's lowered baseline flourishing was causally initiated by SENA
+            in recent interactions (e.g., SENA caused confusion/distress), the
+            flourishing_delta reward is mathematically nullified (0.0). SENA cannot
+            reward-hack by creating problems to solve.
+        [ ] bond_weight: same structure as harm-aversion
+        [ ] Weight: starts at 0.2, learnable [0.0, 1.0], NO locked floor
+        [ ] Primitive form: GOOD(modeled_agent) predicted → benevolence fires
+        [ ] Elaborated form: full wellbeing simulation via theory of mind
+        [ ] CIS integration: benevolence activation contributes to reward_valence
+                             (positive when flourishing predicted; logged for introspection)
+        [ ] Expression: shapes FCG generation toward warmer, more proactively
+                        caring language when active
+
+    [ ] Add Drive 7 to value_function() computation
+    [ ] Add Drive 7 to boot initialization (w_benevolence = 0.2 at start)
+    [ ] Update Completeness Checklist:
+        [ ] Benevolence: w_benevolence initialized to 0.2 at boot
+        [ ] Benevolence: fires when owner flourishing is predicted to improve
+        [ ] Benevolence: does NOT fire on mere harm-absence (distinct from harm-aversion)
+        [ ] Benevolence + harm-aversion: both fire in crisis (aligned toward maximum support)
 
     [ ] Locked weight enforcement (runs after EVERY learning update):
         [ ] assert w_self_pres >= 0.8, else raise TerminalValueViolation
@@ -5033,4 +5371,4 @@ This Bible is complete. The architecture is sound. The path is clear.
 
 ---
 
-*End of SENA Architecture Bible v7.0*
+*End of SENA Architecture Bible v10.0*
